@@ -1,2 +1,27 @@
-public class StudentService {
+import java.util.ArrayList;
+import java.util.Scanner;
+
+class StudentService {
+ArrayList<Student>students= new ArrayList<>();
+Scanner sc = new Scanner(System.in);
+
+void Add_Student(){
+    System.out.println("==== ADD STUDENT ====");
+    System.out.println();
+    System.out.print("Enter Student ID : ");
+    int id = sc.nextInt();
+    sc.nextLine();
+    System.out.print("Enter Student Name : ");
+    String name = sc.nextLine();
+    System.out.print("Enter Student Age : ");
+    int age = sc.nextInt();
+    sc.nextLine();
+    System.out.print("Enter Student Marks : ");
+    double marks = sc.nextDouble();
+
+    Student s = new Student(id,name,age,marks);
+    students.add(s);
+    System.out.println("Added Successful ");
+}
+
 }
