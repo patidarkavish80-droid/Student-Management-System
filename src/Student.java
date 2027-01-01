@@ -10,7 +10,7 @@ class Student {
         this.age= age;
         this.marks=marks;
     }
-   void Display_Student(){
+   void DisplayStudent(){
        System.out.println("ID : "+id);
        System.out.println("Name : "+name);
        System.out.println("Age : "+age);

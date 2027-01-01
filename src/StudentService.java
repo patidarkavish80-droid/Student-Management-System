@@ -23,5 +23,13 @@ void Add_Student(){
     students.add(s);
     System.out.println("Added Successful ");
 }
-
+void DisplayAllStudent(){
+    if(students.isEmpty()){
+        System.out.println("Student Details empty...");
+    }else {
+        for(int i=0;i<students.size();i++){
+            students.get(i).DisplayStudent();
+        }
+    }
+}
 }
