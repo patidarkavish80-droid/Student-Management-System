@@ -7,7 +7,6 @@ Scanner sc = new Scanner(System.in);
 
 void Add_Student(){
     System.out.println("==== ADD STUDENT ====");
-    System.out.println();
     System.out.print("Enter Student ID : ");
     int id = sc.nextInt();
     sc.nextLine();
