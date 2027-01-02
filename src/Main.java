@@ -10,7 +10,7 @@ public class Main {
             System.out.println("1.Add Student ");
             System.out.println("2.Display All Student ");
             System.out.println("3.Search Student ");
-            System.out.println("4.Exit");
+            System.out.println("4.Update Student");
 
             System.out.print("Enter your choice : ");
             Scanner sc = new Scanner(System.in);
@@ -27,11 +27,14 @@ public class Main {
                     service.SearchStudent();
                     break;
                 case 4:
+                    service.UpdateStudent();
+                    break;
+                case 5:
                     System.out.println("Exiting Student Management System...");
                     return;
 
 
             }
-        } while (choice != 4);
+        } while (choice != 10);
     }
 }

@@ -32,18 +32,68 @@ class StudentService {
             }
         }
     }
+
     void SearchStudent() {
         System.out.print("Enter Student ID : ");
         int SearchID = sc.nextInt();
         boolean found = false;
-        for(int i=0;i<students.size();i++){
-            if(students.get(i).id==SearchID){
+        for (int i = 0; i < students.size(); i++) {
+            if (students.get(i).id == SearchID) {
                 students.get(i).DisplayStudent();
-                found=true;
+                found = true;
                 break;
             }
-        }if(!found){
+        }
+        if (!found) {
             System.out.println("Student Not Found....");
+        }
+    }
+
+    void UpdateStudent() {
+        System.out.print("Enter Student ID : ");
+        int UpdateID = sc.nextInt();
+        boolean found = false;
+        for (int i = 0; i < students.size(); i++) {
+            if (students.get(i).id == UpdateID) {
+                found = true;
+                students.get(i).DisplayStudent();
+
+                if (found) {
+                    System.out.println("Which Information to Update ?");
+                    System.out.println("1.Name");
+                    System.out.println("2.Age");
+                    System.out.println("3.Marks");
+                    System.out.print("Enter your choice : ");
+                    int choice = sc.nextInt();
+                    sc.nextLine();
+                    switch (choice) {
+                        case 1:
+                            System.out.print("Enter new name: ");
+                            String name = sc.nextLine();
+                            students.get(i).name = name;
+                            System.out.println("Name updated successfully!");
+                            break;
+                        case 2:
+                            System.out.print("Enter new age: ");
+                            int age = sc.nextInt();
+                            students.get(i).age = age;
+                            System.out.println("Age updated successfully!");
+                            break;
+
+                        case 3:
+                            System.out.print("Enter new marks: ");
+                            double marks = sc.nextDouble();
+                            students.get(i).marks = marks;
+                            System.out.println("Marks updated successfully!");
+                            break;
+
+                        default:
+                            System.out.println("Invalid choice!");
+                    }
+                }
+            }
+        }if(!found){
+            System.out.println("Student not found!");
         }
     }
 }
