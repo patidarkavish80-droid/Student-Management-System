@@ -125,4 +125,16 @@ class StudentService {
             System.out.println("Student name not found !");
         }
     }
+    void SortStudentByMarks(){
+        for(int i=0;i<students.size();i++){
+            for(int j=i+1;j<students.size();j++){
+                if(students.get(i).marks<students.get(j).marks){
+                    Student temp = students.get(i);
+                    students.set(i, students.get(j));
+                    students.set(j, temp);
+                }
+            }
+        }
+        DisplayAllStudent();
+    }
 }
