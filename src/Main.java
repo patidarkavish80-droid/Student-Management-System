@@ -11,6 +11,7 @@ public class Main {
             System.out.println("2.Display All Student ");
             System.out.println("3.Search Student ");
             System.out.println("4.Update Student");
+            System.out.println("5.Delete Student");
 
             System.out.print("Enter your choice : ");
             Scanner sc = new Scanner(System.in);
@@ -30,6 +31,9 @@ public class Main {
                     service.UpdateStudent();
                     break;
                 case 5:
+                    service.DeleteStudent();
+                    break;
+                case 6:
                     System.out.println("Exiting Student Management System...");
                     return;
 

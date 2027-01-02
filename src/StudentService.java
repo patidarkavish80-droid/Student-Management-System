@@ -93,7 +93,23 @@ class StudentService {
                 }
             }
         }if(!found){
-            System.out.println("Student not found!");
+            System.out.println("Student ID not found!");
         }
+    }
+    void DeleteStudent(){
+        System.out.print("Enter student ID : ");
+        int SearchId = sc.nextInt();
+        boolean found = false ;
+        for(int i=0;i<students.size();i++){
+            if(students.get(i).id==SearchId){
+                students.remove(i);
+                System.out.println("Student deleted successfully!");
+                found=  true;
+                break;
+            }
+        }if(!found){
+            System.out.println("Student ID not found !");
+        }
+
     }
 }
