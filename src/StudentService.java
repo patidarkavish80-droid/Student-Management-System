@@ -112,4 +112,17 @@ class StudentService {
         }
 
     }
+    void SearchStudengByName(){
+        System.out.print("Enter Student Name : ");
+        String name = sc.nextLine();
+        boolean found = false;
+        for(int i=0;i<students.size();i++){
+            if(students.get(i).name.equalsIgnoreCase(name)){
+                students.get(i).DisplayStudent();
+                found = true;
+            }
+        }if(!found){
+            System.out.println("Student name not found !");
+        }
+    }
 }
