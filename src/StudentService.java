@@ -137,4 +137,11 @@ class StudentService {
         }
         DisplayAllStudent();
     }
+    void CountTotalStudent(){
+        int count = 0;
+        for(int i=0;i<students.size();i++){
+            count++;
+        }
+        System.out.println("Total student are : "+count);
+    }
 }

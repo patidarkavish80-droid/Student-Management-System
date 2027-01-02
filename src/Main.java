@@ -14,6 +14,8 @@ public class Main {
             System.out.println("5.Delete Student");
             System.out.println("6.Update Student");
             System.out.println("7.Student sort By marks ");
+            System.out.println("8.Count Total Student");
+            System.out.println("9.Exit");
 
 
             System.out.print("Enter your choice : ");
@@ -43,6 +45,9 @@ public class Main {
                     service.SortStudentByMarks();
                     break;
                 case 8:
+                    service.CountTotalStudent();
+                    break;
+                case 9:
                     System.out.println("Exiting Student Management System...");
                     return;
             }
